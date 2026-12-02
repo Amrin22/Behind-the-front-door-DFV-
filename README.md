@@ -1,8 +1,8 @@
 # Behind the Front Door
 
 **Understanding domestic and family violence: an Australian course for adults.**
-
-A mobile-first, Rise-style online course on the violence that happens at home, which most often harms mothers and children. Learners learn to recognise domestic and family violence (DFV), including coercive control, understand its impact on children, respond safely to a disclosure, and know where to get help.
+https://tolulope-pedro.github.io/Behind-the-front-door-DFV-/
+A moodle based course on the violence that happens at home, which most often harms mothers and children. Learners learn to recognise domestic and family violence (DFV), including coercive control, understand its impact on children, respond safely to a disclosure, and know where to get help.
 
 Built by **Tolulope Pedro**, instructional designer.
 
