@@ -4,7 +4,7 @@
 
 A mobile-first, Rise-style online course on the violence that happens at home, which most often harms mothers and children. Learners learn to recognise domestic and family violence (DFV), including coercive control, understand its impact on children, respond safely to a disclosure, and know where to get help.
 
-Built by **Tolulope Pedro**, instructional designer, as a portfolio piece. *Kova Learning is a fictional brand.*
+Built by **Tolulope Pedro**, instructional designer.
 
 ## What's inside
 - **7 modules, 21 lessons** (about 3 hours), plus a Start Here lesson
